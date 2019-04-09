@@ -24,13 +24,19 @@ Zenodo page is made by three components:
   - Upload: To upload your data   
   - Communities: To look for communities and their data  
   - Log in and Sing up buttons  
-- Recent upload panel (red):  It contains a list (like a blog) of the latest data uploaded. For each data entry, there are specified:   
+- Recent upload panel (red):  It contains a list (like a blog) of the latest data uploaded. See below how data  
+- Info panels (blue):
+
+ 
+[[https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_home.png]]
+
+
+For each data entry, there are specified:   
   - Date, kind of data (e.g. Dataset, software, presentation), and openness of the data  
   - Title of the data 
   - Authors  
-  - Last upload date and number of upload versions
- 
-[[https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_home.png]]
+  - Last upload date and number of upload versions  
+  - View (button on the right)
 
 ## Sign up (only the first time)  
 - Go to (zenodo.org)[https://zenodo.org] and click on `Sign up` (top-left of the page)   
