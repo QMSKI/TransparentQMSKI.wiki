@@ -17,8 +17,19 @@ Cons of Zenodo:
 In the following, there are the steps on how to upload your data to Zenodo and make them part of the material of the QMSKI community
 
 
-## How does Zenodo look like?  
-
+## How does Zenodo look like? 
+Zenodo page is made by three components:  
+- Top bar (green): It contains:
+  - A search button to search for data in the repository  
+  - Upload: To upload your data   
+  - Communities: To look for communities and their data  
+  - Log in and Sing up buttons  
+- Recent upload panel (red):  It contains a list (like a blog) of the latest data uploaded. For each data entry, there are specified:   
+  - Date, kind of data (e.g. Dataset, software, presentation), and openness of the data  
+  - Title of the data 
+  - Authors  
+  - Last upload date and number of upload versions
+ 
 [[https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_home.png]]
 
 ## Sign up (only the first time)  
