@@ -1,6 +1,5 @@
-# How to: Upload to Zenodo
+Zenodo is a data repository created and maintained by Cern in Geneva (Switzerland) (double-check + reference).    
 
-Zenodo is a data repository created and maintained by Cern in Geneva (Switzerland) (double-check + reference).  
 
 Pros of Zenodo:  
 - It is free  
@@ -10,3 +9,10 @@ Pros of Zenodo:
 
 Cons of Zenodo:  
 - 
+
+In the following, there are the steps on how to upload your data to Zenodo and make them part of the material of the QMSKI community
+
+# Sign up (only the first time)  
+- Go to (zenodo.org)[https://zenodo.org] and click on `Sign up` (top-left of the page)   
+- Sign up using GitHub, ORCID, or your email address  
+  - If you have GitHub account, sing up with that. It will be easy when you will need to upload your software to Zenodo to get your DOI
