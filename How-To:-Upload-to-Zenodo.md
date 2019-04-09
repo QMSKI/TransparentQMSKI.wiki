@@ -19,6 +19,8 @@ In the following, there are the steps on how to upload your data to Zenodo and m
 
 ## How does Zenodo look like?  
 
+[[https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_home.png]]
+
 ## Sign up (only the first time)  
 - Go to (zenodo.org)[https://zenodo.org] and click on `Sign up` (top-left of the page)   
 - Sign up using GitHub, ORCID, or your email address  
