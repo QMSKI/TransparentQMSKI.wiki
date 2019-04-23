@@ -1,1 +1,3 @@
-Welcome to the Transparent-QMSKI wiki!
+Content of the **Transparent** QMSKI wiki
+
+- How to: Zenodo
