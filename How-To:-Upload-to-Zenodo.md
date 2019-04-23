@@ -18,7 +18,7 @@ In the following, there are the steps on how to upload your data to Zenodo and m
 
 
 ## How does Zenodo look like? 
-Zenodo page is made by three components:  
+The Zenodo home page is made by three parts:  
 - Top bar (green): It contains:
   - A search button to search for data in the repository  
   - Upload: To upload your data   
