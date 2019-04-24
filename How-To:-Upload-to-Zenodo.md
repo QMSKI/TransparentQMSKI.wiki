@@ -1,7 +1,11 @@
  ** PAGE UNDER CONSTRUCTION **
 
+- [What is Zenodo?](#what_is_Zenodo)  
+- [How does Zenodo look like?](#how_does_zenodo_look_like)   
 
-## What is Zenodo?
+
+
+## [What is Zenodo?](#what_is_Zenodo)
 [Zenodo](https://zenodo.org) is a data repository created and maintained by Cern in Geneva (Switzerland) (double-check + reference).    
 
 
@@ -17,7 +21,7 @@ Cons of Zenodo:
 In the following, there are the steps on how to upload your data to Zenodo and make them part of the material of the QMSKI community
 
 
-## How does Zenodo look like? 
+## [How does Zenodo look like?](#how_does_zenodo_look_like) 
 The Zenodo home page is made by three parts:  
 - Top bar (green): It contains:
   - A search button to search for data in the repository  
