@@ -18,17 +18,15 @@ Pros of Zenodo:
 Cons of Zenodo:
 - To add
 
-In the following, there are the steps on how to upload your data to Zenodo and make them part of the material of the QMSKI community
-
 
 ## How does Zenodo look like? <a name="how_does_zenodo_look_like"></a> 
-The Zenodo home page is made by three parts:  
-- Top bar (green): It contains:
+The Zenodo home page is composed of three parts:  
+- Top bar (red): It contains:
   - A search button to search for data in the repository  
   - Upload: To upload your data   
   - Communities: To look for communities and their data  
   - Log in and Sing up buttons  
-- Recent upload panel (red):  It contains a list (like a blog) of the latest data uploaded. See below how data  
+- Recent uploads panel (purple):  It contains a list (like a blog) of the latest data uploaded. See below how data  
 - Info panels (blue):
 
  
