@@ -1,6 +1,6 @@
 Content of the **Transparent QMSKI** wiki:
 
-- [How to: Upload to Zenodo](https://github.com/QMSKI/TransparentQMSKI/wiki/How-To:-Upload-to-Zenodo)  
+- [How to: Upload data to Zenodo](https://github.com/QMSKI/TransparentQMSKI/wiki/How-To:-Upload-to-Zenodo)  
 - How to: Pick a License   
 - How to: Jupyter Notebook
 
