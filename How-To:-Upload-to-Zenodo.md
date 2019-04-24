@@ -43,7 +43,7 @@ For each data entry, there are specified:
   - Last upload date and number of upload versions  
   - View (button on the right)
 
-## [Sign up to Zenodo (only the first time)] <a name="sign_up"></a> 
+## Sign up to Zenodo (only the first time) <a name="sign_up"></a> 
 - Go to [zenodo.org](https://zenodo.org) and click on `Sign up` (top-left of the page)   
 - Sign up using GitHub, ORCID, or your email address  
   - If you have GitHub account, sing up with that. It will be easy when you will need to upload your software to Zenodo to get your DOI
