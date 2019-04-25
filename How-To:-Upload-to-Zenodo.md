@@ -45,12 +45,13 @@ For each data entry, there are specified:
 
 ## Upload data to Zenodo <a name="upload_data"></a>  
 - Click `Upload` (middle of top bar)  
-- Click `New Upload` (top-left)  
-- Upload your data:  
+- Click `New Upload` (top-left)   
+[[https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_upload.png]]
+- Upload your data (blu square in figure above):  
   - Drag and drop files or upload file with the `Choose files` button  
   - Click `Start Upload`  
   - Once the upload of all your data is completed, you can publish them by clicking `Publish`. Note that publishing the data is an irreversible step: You cannot un-publish your data. Data get a digital object identifier (DOI) once they get published, and thus become permanent. You can create various versions of your dataset (see below)  
-- Fill out the metadata information:  
+- Fill out the metadata information (purple square):  
   - Communities: Type `QMKSI`. Zenodo will send a request to us and we will accept your data as part of our community data. This means that your data will be searchable when typing `QMKSI` in the Zenodo repository  
   - Upload type: Choose your data type  
   - Basic information: These fields are required and self-explanatory. Note that you can reserve a DOI before publishing your data, and use it while preparing your manuscript (for example)  
