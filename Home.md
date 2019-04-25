@@ -8,11 +8,11 @@ The guidelines in this wiki represent the first concrete steps. The aim of this 
 - Build on the work of other researchers with confidence and efficiency  
 
 
-Content of the **Transparent QMSKI** wiki:
-
+Content of the **Transparent QMSKI** wiki  
+[add generic content - detailed content in navigation bar on the right] 
 
 **Wiki curators**    
-Serena Bonaretti, [add other curators]
+Serena Bonaretti, [add other curators] 
    
 **Cite this Wiki**  
 [add citation]
