@@ -3,8 +3,7 @@
 - [What is Zenodo?](#what_is_Zenodo)  
 - [How does Zenodo look like?](#how_does_zenodo_look_like)   
 - [Sign up to Zenodo](#sign_up) 
-
-
+- [Upload data to Zenodo](#upload_data)
 
 ## What is Zenodo? <a name="what_is_Zenodo"></a>
 [Zenodo](https://zenodo.org) is an open-access data repository developed under the European OpenAIRE program and maintained by CERN in Geneva, Switzerland. Researchers can deposit data, software, reports, presentation, and other outputs of their work [[1](#ref_wiki)].   
@@ -29,7 +28,6 @@ The Zenodo home page is composed of three parts:
 - Recent uploads panel (purple):  It contains a list (like a blog) of the latest data uploaded. See below how data  
 - Info panels (blue):
 
- 
 [[https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_home.png]]
 
 
@@ -41,9 +39,20 @@ For each data entry, there are specified:
   - View (button on the right)
 
 ## Sign up to Zenodo (only the first time) <a name="sign_up"></a> 
-- Go to [zenodo.org](https://zenodo.org) and click on `Sign up` (top-left of the page)   
+- Go to [zenodo.org](https://zenodo.org) and click `Sign up` (top-right)   
 - Sign up using GitHub, ORCID, or your email address  
-  - If you have GitHub account, sing up with that. It will be easy when you will need to upload your software to Zenodo to get your DOI
+  - If you have GitHub account, we recommend you sing up with that. It will be easy when you need to upload your software to Zenodo to get your DOI
+
+## Upload data to Zenodo <a name="upload_data"></a>  
+- Click `Upload` (middle of top bar)  
+- Click `New Upload` (top-left)  
+- Upload your data:  
+  - Drag and drop files or upload file with the `Choose files` button  
+  - Click `Start Upload`  
+  - Once the upload of all your data is completed, you can publish them by clicking `Publish`. Note that publishing the data is an irreversible step: You cannot un-publish your data. Data get a digital object identifier (DOI) once they get published, and thus become permanent. You can create various versions of your dataset (see below)  
+- Fill out the metadata information:  
+  - Communities: Type `QMKSI`. Zenodo will send a request to us and we will accept your data as part of our community data. This means that your data will be searchable when typing `QMKSI` in the Zenodo repository
+
 
 
 ### References    
