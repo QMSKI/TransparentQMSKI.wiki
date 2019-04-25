@@ -3,9 +3,10 @@
 - [What is Zenodo?](#what_is_Zenodo)  
 - [How does Zenodo look like?](#how_does_zenodo_look_like)   
 - [Sign up to Zenodo](#sign_up) 
-- (#upload_data)[Upload data to Zenodo]
+- [Upload data to Zenodo](#upload_data)
 
-## What is Zenodo? <a name="what_is_Zenodo"></a>
+<a name="what_is_Zenodo"></a>
+## What is Zenodo? 
 [Zenodo](https://zenodo.org) is an open-access data repository developed under the European OpenAIRE program and maintained by CERN in Geneva, Switzerland. Researchers can deposit data, software, reports, presentation, and other outputs of their work [[1](#ref_wiki)].   
 
 Pros of Zenodo:  
@@ -17,8 +18,8 @@ Pros of Zenodo:
 Cons of Zenodo:
 - To add
 
-
-## How does Zenodo look like? <a name="how_does_zenodo_look_like"></a> 
+<a name="how_does_zenodo_look_like"></a>
+## How does Zenodo look like?  
 The Zenodo home page is composed of three parts:  
 - Top bar (red): It contains:
   - A search button to search for data in the repository  
@@ -38,12 +39,14 @@ For each data entry, there are specified:
   - Last upload date and number of upload versions  
   - View (button on the right)
 
-## Sign up to Zenodo (only the first time) <a name="sign_up"></a> 
+<a name="sign_up"></a> 
+## Sign up to Zenodo (only the first time) 
 - Go to [zenodo.org](https://zenodo.org) and click `Sign up` (top-right)   
 - Sign up using GitHub, ORCID, or your email address  
   - If you have GitHub account, we recommend you sing up with that. It will be easy when you need to upload your software to Zenodo to get your DOI
 
-## Upload data to Zenodo <a name="upload_data"></a>  
+<a name="upload_data"></a> 
+## Upload data to Zenodo  
 - Click `Upload` (middle of top bar)  
 - Click `New Upload` (top-left)   
 - You get a page like this:  
