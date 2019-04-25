@@ -60,8 +60,13 @@ For each data entry, there are specified:
       - Embargoed access: your data will become open access after a date you specify  
       - Restricted access: your data are visible only under your conditions  
       - Closed access: your data are visible only to you  
-    License: See [here]() how to choose the license
+    License: See [here](https://github.com/QMSKI/TransparentQMSKI/wiki/How-to:-Choose-a-License) how to choose a license
   - Fill out the remaining recommended and optional fields - they are self-explanatory 
+  
+**Notes**:  
+- You can save several time by clicking `Save` at the top or bottom of the page  
+- Once you click `Publish` you cannot change the published data. However you can still change the metadata  
+
 
 
 ### References    
