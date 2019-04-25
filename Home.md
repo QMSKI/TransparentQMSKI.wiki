@@ -10,7 +10,11 @@ The guidelines in this wiki represent the first concrete steps. The aim of this 
 
 Content of the **Transparent QMSKI** wiki:
 
-- [How to: Upload data to Zenodo](https://github.com/QMSKI/TransparentQMSKI/wiki/How-To:-Upload-to-Zenodo)  
-- [How to: Choose a License](https://github.com/QMSKI/TransparentQMSKI/wiki/How-to:-Choose-a-License)   
-- [How to: Jupyter Notebook](https://github.com/QMSKI/TransparentQMSKI/wiki/How-to:-Jupyter-Notebook)
+
+**Curators of the Wiki** 
+Serena Bonaretti, [add other curators]
+   
+**Cite this Wiki**  
+[add citation]
+
 
