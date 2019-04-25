@@ -11,7 +11,7 @@ The guidelines in this wiki represent the first concrete steps. The aim of this 
 Content of the **Transparent QMSKI** wiki:
 
 
-**Curators of the Wiki** 
+**Wiki curators**    
 Serena Bonaretti, [add other curators]
    
 **Cite this Wiki**  
