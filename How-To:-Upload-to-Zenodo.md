@@ -46,6 +46,7 @@ For each data entry, there are specified:
 ## Upload data to Zenodo <a name="upload_data"></a>  
 - Click `Upload` (middle of top bar)  
 - Click `New Upload` (top-left)   
+- You get a page like this:  
 [[https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_upload.png]]
 - Upload your data (blu square in figure above):  
   - Drag and drop files or upload file with the `Choose files` button  
