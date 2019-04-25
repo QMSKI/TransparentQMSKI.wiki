@@ -60,6 +60,7 @@ For each data entry, there are specified:
       - Embargoed access: your data will become open access after a date you specify  
       - Restricted access: your data are visible only under your conditions  
       - Closed access: your data are visible only to you  
+    License: See [here]() how to choose the license
   - Fill out the remaining recommended and optional fields - they are self-explanatory 
 
 
