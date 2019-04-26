@@ -1,6 +1,7 @@
 ** PAGE UNDER CONSTRUCTION **
 
 Basic  
+- [What is Jupyter notebook?](#what_is_jupyter)
 - [Install and launch Jupyter notebook](#install_jupyter)
 - [Writing code and running cells](#running_cells)
 - [Dependences](#dependences)
@@ -9,6 +10,9 @@ Basic
 Advanced  
 - [Mixing python and R](#mixing_python_r)  
 - [Extensions](#extensions)
+
+<a name="what_is_jupyter"></a>
+## What is Jupyter notebook?
 
 <a name="install_jupyter"></a>
 ## Install and launch Jupyter notebook 
