@@ -4,7 +4,8 @@
 - [How does Zenodo look like?](#how_does_zenodo_look_like)   
 - [Sign up to Zenodo](#sign_up) 
 - [Upload data to Zenodo](#upload_data)
-- [DOI and citations?](#data_citation)
+- [DOI and citations](#data_citation)  
+- [Edit metadata, new data version, and view/download statistics](#edit_stats)
 
 <a name="what_is_Zenodo"></a>
 ## What is Zenodo? 
@@ -75,17 +76,22 @@ For each data entry, there are specified:
 
 <a name="data_citation"></a> 
 ## DOI and citation
-On the left banner, you can see how to cite your data:  
+In the bottom of the left banner, you can see how to cite your data:  
 <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_citations.png" alt="zenodo_citations" width="350"/>   
  
 - By clicking on the DOI badge (purple rectangle), you can get code in HTML, md, rst, etc. code to insert your badge in your website, etc  
 - You get the DOI of the current version of your data, or of the whole dataset (red square)  
 - You get the how to cite your data both in natural text and downloadable as .bib and other formats (blue square)  
 
+<a name="edit_stats"></a>
+## Edit metadata, new data version, and view/download statistics
 
+In the top of the left banner, you can:   
+<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_edit_stats.png" alt="zenodo_edit_stats" width="350"/>  
 
-
-
+- Edit your metadata (red square): Click `Edit` and change your metadata where needed. `Save` before closing  
+- Create a new version of your data (red square): Click `New version` and upload a new version of your data, follow the [upload instruction](#upload_data)  
+- See you data statistics (purple square): See the number of views and downloads and more details by clicking `See more details`
 
 
 ### References    
