@@ -5,7 +5,7 @@
 - [Sign up to Zenodo](#sign_up) 
 - [Upload data to Zenodo](#upload_data)
 - [DOI and citations](#data_citation)  
-- [Edit metadata, new data version, and view/download statistics](#edit_stats)
+- [Edit metadata, add new data version, and view data statistics](#edit_stats)
 
 <a name="what_is_Zenodo"></a>
 ## What is Zenodo? 
@@ -87,7 +87,7 @@ In the bottom of the left banner, you can:
 
 
 <a name="edit_stats"></a>
-## Edit metadata, new data version, and view/download statistics
+## Edit metadata, add new data version, and view data statistics
 
 In the top of the left banner, you can:   
 - Edit your metadata (red square): Click `Edit` and change your metadata where needed. `Save` before closing  
