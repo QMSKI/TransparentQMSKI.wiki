@@ -21,3 +21,9 @@ Advanced
 
 <a name="tips_tricks"></a>
 ## Tips and tricks
+
+<a name="mixing_python_r"></a>
+## Mixing python and R
+
+<a name="extensions"></a>
+## Extensions
