@@ -75,11 +75,12 @@ For each data entry, there are specified:
 - Once you click `Publish` you cannot change the published data. However you can still change the metadata  
 
 <a name="data_citation"></a> 
-## DOI and citation  
+## DOI and citations  
 
 In the bottom of the left banner, you can:  
 <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_citations.png" alt="zenodo_citations" width="350"/>   
- 
+
+
 - Get your DOI badge (purple rectangle): By clicking on the DOI badge, you get HTML, md, etc., code to insert the badge in your website or documents
 - See the DOI of the current version of your data, or of the whole dataset (red square)  
 - See your data citation in natural text and download citation files (blue square)  
