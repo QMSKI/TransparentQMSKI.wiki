@@ -9,11 +9,12 @@ Basic
 
 Advanced  
 - [Mixing python and R](#mixing_python_r)  
-- [Extensions](#extensions)
+- [Extensions](#extensions)  
+- [Slides for presentations](#presentations)
 
 <a name="what_is_jupyter"></a>
 ## What is Jupyter notebook?  
-[Jupyter notebook](https://jupyter.org/) is a web application used to create documents containing narrative, live code, and visualizations. It is one of the most used notebooks to create reproducible workflows.
+[Jupyter notebook](https://jupyter.org/) is a web application used to create documents containing narrative, live code, and visualizations. It is one of the most used tools to create reproducible workflows.
 
 <a name="install_jupyter"></a>
 ## Install and launch Jupyter notebook 
@@ -39,3 +40,6 @@ Note that packages are listed separated by comma and without space in between
 
 <a name="extensions"></a>
 ## Extensions
+
+<a name="presentations"></a>
+## Slides for presentations
