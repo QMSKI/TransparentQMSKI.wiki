@@ -74,10 +74,10 @@ For each data entry, there are specified:
 - Once you click `Publish` you cannot change the published data. However you can still change the metadata  
 
 <a name="data_citation"></a> 
-How to cite my data?
+## How to cite my data?
 
-<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_citations.png" alt="zenodo_citations" width="200"/>
-[[https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_citations.png]]
+<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_citations.png" alt="zenodo_citations" width="300"/>
+
 
 ### References    
 [1]<a name="ref_wiki"></a> https://en.wikipedia.org/wiki/Zenodo
