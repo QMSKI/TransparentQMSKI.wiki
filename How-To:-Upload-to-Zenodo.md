@@ -4,7 +4,7 @@
 - [How does Zenodo look like?](#how_does_zenodo_look_like)   
 - [Sign up to Zenodo](#sign_up) 
 - [Upload data to Zenodo](#upload_data)
-- [How to cite my data?](#data_citation)
+- [DOI and citations?](#data_citation)
 
 <a name="what_is_Zenodo"></a>
 ## What is Zenodo? 
@@ -74,9 +74,18 @@ For each data entry, there are specified:
 - Once you click `Publish` you cannot change the published data. However you can still change the metadata  
 
 <a name="data_citation"></a> 
-## How to cite my data?
+## DOI and citation
+On the left banner, you can see how to cite your data:  
+<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_citations.png" alt="zenodo_citations" width="350"/>   
+ 
+- By clicking on the DOI badge (purple rectangle), you can get code in HTML, md, rst, etc. code to insert your badge in your website, etc  
+- You get the DOI of the current version of your data, or of the whole dataset (red square)  
+- You get the how to cite your data both in natural text and downloadable as .bib and other formats (blue square)  
 
-<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_citations.png" alt="zenodo_citations" width="300"/>
+
+
+
+
 
 
 ### References    
