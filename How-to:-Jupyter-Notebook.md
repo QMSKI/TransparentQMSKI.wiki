@@ -12,7 +12,8 @@ Advanced
 - [Extensions](#extensions)
 
 <a name="what_is_jupyter"></a>
-## What is Jupyter notebook?
+## What is Jupyter notebook?  
+[Jupyter notebook](https://jupyter.org/) is a web application used to create documents containing narrative, live code, and visualizations. It is one of the most used notebooks to create reproducible workflows.
 
 <a name="install_jupyter"></a>
 ## Install and launch Jupyter notebook 
@@ -22,7 +23,7 @@ Advanced
 
 <a name="Dependences"></a>
 ## Dependences  
-To make your code reproducible, it is important to specify dependences. Versions of packages can change over time and functions can work differently after major updates.  
+To make code reproducible, it is important to specify dependences. Versions of packages can change over time and functions can work differently after major updates.  
 
 Dependences are commonly declared at the end of a notebook. The magic extension [`watermark`](https://github.com/rasbt/watermark) prints out versions of python, ipython, and packages, and hardware information: 
 
