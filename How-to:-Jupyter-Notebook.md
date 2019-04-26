@@ -19,6 +19,9 @@ Advanced
 <a name="Dependences"></a>
 ## Dependences
 
+
+<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/jupyter_dependences.png" alt="jupyter_dependences" width="350"/> 
+
 <a name="tips_tricks"></a>
 ## Tips and tricks
 
