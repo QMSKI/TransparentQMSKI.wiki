@@ -18,8 +18,9 @@ Advanced
 
 <a name="Dependences"></a>
 ## Dependences  
-To make your code reproducible, it is important to specify dependences. Versions of packages can change over time and functions can work differently after major updates. 
-The IPython magic extension [`watermark`](https://github.com/rasbt/watermark) prints out versions of python, ipython, and packages, and hardware information: 
+To make your code reproducible, it is important to specify dependences. Versions of packages can change over time and functions can work differently after major updates.  
+
+Dependences are commonly declared at the end of a notebook. The magic extension [`watermark`](https://github.com/rasbt/watermark) prints out versions of python, ipython, and packages, and hardware information: 
 
 <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/jupyter_dependences.png" alt="jupyter_dependences" width="350"/> 
 
