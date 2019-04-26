@@ -17,10 +17,13 @@ Advanced
 ## Writing code and running cells
 
 <a name="Dependences"></a>
-## Dependences
-
+## Dependences  
+To make your code reproducible, it is important to specify dependences. Versions of packages can change over time and functions can work differently after major updates. 
+The IPython magic extension [`watermark`](https://github.com/rasbt/watermark) prints out versions of python, ipython, and packages, and hardware information: 
 
 <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/jupyter_dependences.png" alt="jupyter_dependences" width="350"/> 
+
+Note that packages are listed separated by comma and without space in between
 
 <a name="tips_tricks"></a>
 ## Tips and tricks
