@@ -76,7 +76,7 @@ For each data entry, there are specified:
 <a name="data_citation"></a> 
 How to cite my data?
 
-
+<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_citations.png" alt="zenodo_citations" width="200"/>
 [[https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_citations.png]]
 
 ### References    
