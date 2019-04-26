@@ -78,23 +78,23 @@ For each data entry, there are specified:
 ## DOI and citations  
 
 In the bottom of the left banner, you can:  
+- Get your DOI badge (purple rectangle): By clicking on the DOI badge, you get HTML, md, etc., code to insert the badge in your website or documents
+- See the DOI of the current version of your data, or of the whole dataset (red square)  
+- See your data citation in natural text and download citation files (blue square)    
+
 <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_citations.png" alt="zenodo_citations" width="350"/>   
 
 
-- Get your DOI badge (purple rectangle): By clicking on the DOI badge, you get HTML, md, etc., code to insert the badge in your website or documents
-- See the DOI of the current version of your data, or of the whole dataset (red square)  
-- See your data citation in natural text and download citation files (blue square)  
 
 <a name="edit_stats"></a>
 ## Edit metadata, new data version, and view/download statistics
 
 In the top of the left banner, you can:   
-
-<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_edit_stats.png" alt="zenodo_edit_stats" width="350"/>  
-
 - Edit your metadata (red square): Click `Edit` and change your metadata where needed. `Save` before closing  
 - Create a new version of your data (red square): Click `New version` and upload a new version of your data, follow the [upload instruction](#upload_data)  
 - See you data statistics (purple square): See the number of views and downloads and more details by clicking `See more details`
+
+<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_edit_stats.png" alt="zenodo_edit_stats" width="350"/>  
 
 
 ### References    
