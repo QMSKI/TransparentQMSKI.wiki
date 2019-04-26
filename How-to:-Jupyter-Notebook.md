@@ -19,9 +19,9 @@ Advanced
 <a name="install_jupyter"></a>
 ## Install and launch Jupyter notebook   
 The easiest way to install Jupyter notebook is through [Anaconda](https://www.anaconda.com/), a distribution of Python and R:  
-- `Download Anaconda`(https://www.anaconda.com/distribution/) for Python 3.7 (unless you have different requirements for your project)  
-- Install following the specifics of your operating system - the installation is the one of a standard software  
-- Launch Anaconda. You will get this:  
+- [Download Anaconda](https://www.anaconda.com/distribution/) for Python 3.7 (unless you have different requirements for your project)  
+- Install following the specifics for your operating system 
+- Launch Anaconda:  
 
 <a name="running_cells"></a>
 ## Writing code and running cells
