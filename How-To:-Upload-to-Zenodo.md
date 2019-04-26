@@ -4,6 +4,7 @@
 - [How does Zenodo look like?](#how_does_zenodo_look_like)   
 - [Sign up to Zenodo](#sign_up) 
 - [Upload data to Zenodo](#upload_data)
+- [How to cite my data?](#data_citation)
 
 <a name="what_is_Zenodo"></a>
 ## What is Zenodo? 
@@ -72,7 +73,11 @@ For each data entry, there are specified:
 - You can save several time by clicking `Save` at the top or bottom of the page  
 - Once you click `Publish` you cannot change the published data. However you can still change the metadata  
 
+<a name="data_citation"></a> 
+How to cite my data?
 
+
+[[https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_citations.png]]
 
 ### References    
 [1]<a name="ref_wiki"></a> https://en.wikipedia.org/wiki/Zenodo
