@@ -75,18 +75,20 @@ For each data entry, there are specified:
 - Once you click `Publish` you cannot change the published data. However you can still change the metadata  
 
 <a name="data_citation"></a> 
-## DOI and citation
-In the bottom of the left banner, you can see how to cite your data:  
+## DOI and citation  
+
+In the bottom of the left banner, you can:  
 <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_citations.png" alt="zenodo_citations" width="350"/>   
  
-- By clicking on the DOI badge (purple rectangle), you can get code in HTML, md, rst, etc. code to insert your badge in your website, etc  
-- You get the DOI of the current version of your data, or of the whole dataset (red square)  
-- You get the how to cite your data both in natural text and downloadable as .bib and other formats (blue square)  
+- Get your DOI badge (purple rectangle): By clicking on the DOI badge, you get HTML, md, etc., code to insert the badge in your website or documents
+- See the DOI of the current version of your data, or of the whole dataset (red square)  
+- See your data citation in natural text and download citation files (blue square)  
 
 <a name="edit_stats"></a>
 ## Edit metadata, new data version, and view/download statistics
 
 In the top of the left banner, you can:   
+
 <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_edit_stats.png" alt="zenodo_edit_stats" width="350"/>  
 
 - Edit your metadata (red square): Click `Edit` and change your metadata where needed. `Save` before closing  
