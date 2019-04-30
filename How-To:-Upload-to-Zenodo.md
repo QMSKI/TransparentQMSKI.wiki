@@ -113,9 +113,9 @@ Zenodo allows you to automatically upload your software from GitHub to get a DOI
   - Click `Create a new release`:  
     <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/github_release2.png" alt="github_release2" width="450"/>  
 
-  - Fill out:   
-    - Tag version: See suggestions on the right  
-    - Software title  
+  - And:   
+    - Fill out `Tag version` (see suggestions on the right) and `Release title` 
+    - Press `Publish release`
     <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/github_release3.png" alt="github_release2" width="450"/>  
      
 - Go back to Zenodo (https://zenodo.org/account/settings/github/), click on your repository and get your DOI:
