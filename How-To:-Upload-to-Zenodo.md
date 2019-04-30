@@ -1,10 +1,13 @@
  ** PAGE UNDER CONSTRUCTION **
 
+Basic: 
 - [What is Zenodo?](#what_is_Zenodo)  
 - [How does Zenodo look like?](#how_does_zenodo_look_like)   
 - [Sign up to Zenodo](#sign_up) 
 - [Upload data to Zenodo](#upload_data)
 - [DOI and citations](#data_citation)  
+
+Advanced: 
 - [Edit metadata, add new data version, and view data statistics](#edit_stats)  
 - [Upload code from GitHub](#github_code)
 
@@ -30,24 +33,20 @@ The Zenodo home page is composed of three parts:
   - Search communities 
   - Log in  
   - Sing up (only the first time) 
-- Recent uploads panel (purple):  It contains a list (like a blog) of the latest data uploaded
+- Recent uploads panel (purple):  It contains a list (like a blog) of the latest data uploaded. For each dataset, you can see: 
+  - Date, data type (e.g. dataset, software, presentation), data openness  
+  - Title, authors, short description, last upload date, and number of upload versions  
+  - View (button on the right) to access the dataset 
 - Info panels (blue): It contains some information about the repository and how to use it
 
 [[https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_home.png]]
 
 
-For each data entry, there are specified:   
-  - Date, kind of data (e.g. Dataset, software, presentation), and openness of the data  
-  - Title of the data 
-  - Authors  
-  - Last upload date and number of upload versions  
-  - View (button on the right)
-
 <a name="sign_up"></a> 
 ## Sign up to Zenodo (only the first time) 
 - Go to [zenodo.org](https://zenodo.org) and click `Sign up` (top-right)   
 - Sign up using GitHub, ORCID, or your email address  
-  - If you have GitHub account, we recommend you sing up with that. It will be easy when you need to upload your software to Zenodo to get your DOI
+  - If you have a GitHub account, we recommend you to sign up with that. It will be easy when you need to [upload your software to Zenodo](#github_code)
 
 <a name="upload_data"></a> 
 ## Upload data to Zenodo  
@@ -58,6 +57,7 @@ For each data entry, there are specified:
 - Upload your data (blu square in figure above):  
   - Drag and drop files or upload file with the `Choose files` button  
   - Click `Start Upload`  
+  - Once your data is uploaded, click `Save` (top-right)
   - Once the upload of all your data is completed, you can publish them by clicking `Publish`. Note that publishing the data is an irreversible step: You cannot un-publish your data. Data get a digital object identifier (DOI) once they get published, and thus become permanent. You can create various versions of your dataset (see below)  
 - Fill out the metadata information (purple square):  
   - *Communities*: Type `QMKSI`. Zenodo will send a request to us and we will accept your data as part of our community data. This means that your data will be searchable when typing `QMKSI` in the Zenodo repository  
