@@ -5,11 +5,12 @@
 - [Sign up to Zenodo](#sign_up) 
 - [Upload data to Zenodo](#upload_data)
 - [DOI and citations](#data_citation)  
-- [Edit metadata, add new data version, and view data statistics](#edit_stats)
+- [Edit metadata, add new data version, and view data statistics](#edit_stats)  
+- [Upload code from GitHub](#github_code)
 
 <a name="what_is_Zenodo"></a>
 ## What is Zenodo? 
-[Zenodo](https://zenodo.org) is an open-access data repository developed under the European OpenAIRE program and maintained by CERN in Geneva, Switzerland. On Zenodo, researchers can deposit data, software, reports, presentation, and other outputs of their work [[1](#ref_wiki)].   
+[Zenodo](https://zenodo.org) is an open-access data repository developed under the European OpenAIRE program and maintained by CERN in Geneva, Switzerland. In Zenodo, researchers can deposit data, software, reports, presentation, and other outputs of their work [[1](#ref_wiki)].   
 
 Pros of Zenodo:  
 - It is free  
@@ -17,19 +18,20 @@ Pros of Zenodo:
 - It provides DOIs (Digital Object Identifiers), which make your data citable and persistently available
 - It allows creating communities
 
-Cons of Zenodo:
-- To add
+Alternatives to Zenodo:
+- [Figshare](https://figshare.com/), institutional repositories
 
 <a name="how_does_zenodo_look_like"></a>
 ## How does Zenodo look like?  
 The Zenodo home page is composed of three parts:  
-- Top bar (red): It contains:
-  - A search button to search for data in the repository  
-  - Upload: To upload your data   
-  - Communities: To look for communities and their data  
-  - Log in and Sing up buttons  
-- Recent uploads panel (purple):  It contains a list (like a blog) of the latest data uploaded. See below how data  
-- Info panels (blue):
+- Top bar (red): It contains buttons to:
+  - Search for data in the repository  
+  - Upload data   
+  - Search communities 
+  - Log in  
+  - Sing up (only the first time) 
+- Recent uploads panel (purple):  It contains a list (like a blog) of the latest data uploaded
+- Info panels (blue): It contains some information about the repository and how to use it
 
 [[https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_home.png]]
 
@@ -95,6 +97,9 @@ In the top of the left banner, you can:
 - See you data statistics (purple square): See the number of views and downloads and more details by clicking `See more details`
 
 <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_edit_stats.png" alt="zenodo_edit_stats" width="350"/>  
+
+<a name="github_code"></a>
+## Upload code from GitHub
 
 
 ### References    
