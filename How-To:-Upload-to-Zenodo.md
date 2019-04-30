@@ -74,7 +74,7 @@ The Zenodo home page is composed of three parts:
   
 **Notes**:  
 - You can save several time by clicking `Save` at the top or bottom of the page  
-- Once you click `Publish` you cannot change the published data. However you can still change the metadata  
+- Once you click `Publish` you cannot change the published data. However you can still [edit the metadata](#edit_stats)   
 
 <a name="data_citation"></a> 
 ## DOI and citations  
