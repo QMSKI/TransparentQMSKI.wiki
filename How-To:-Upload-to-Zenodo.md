@@ -58,19 +58,19 @@ The Zenodo home page is composed of three parts:
   - Drag and drop files or upload file with the `Choose files` button  
   - Click `Start Upload`  
   - Once your data is uploaded, click `Save` (top-right)
-  - Once the upload of all your data is completed, you can publish them by clicking `Publish`. Note that publishing the data is an irreversible step: You cannot un-publish your data. Data get a digital object identifier (DOI) once they get published, and thus become permanent. You can create various versions of your dataset (see below)  
+  - Once the upload of all your data is completed, you can publish them by clicking `Publish`. Note that publishing the data is an irreversible step: You cannot un-publish your data. Data get a digital object identifier (DOI) once they get published, and thus become permanent. If you need to modify your data, you can create a [new version of your dataset](#edit_stats)  
 - Fill out the metadata information (purple square):  
-  - *Communities*: Type `QMKSI`. Zenodo will send a request to us and we will accept your data as part of our community data. This means that your data will be searchable when typing `QMKSI` in the Zenodo repository  
-  - *Upload type*: Choose your data type  
-  - *Basic information*: These fields are required and self-explanatory. Note that you can reserve a DOI before publishing your data, and use it while preparing your manuscript (for example)  
+  - *Communities*: Type `QMKSI`. Zenodo will send a request to us and we will accept your data as part of our community data. Being part of the community means that your data will be listed when typing `QMKSI` in the Zenodo `Search` button  
+  - *Upload type*: Choose your data type: Publication, poster, presentation, dataset, ...  
+  - *Basic information*: These fields are self-explanatory. Note that you can reserve a DOI before publishing your data, and, for example, use it while preparing your manuscript
   - *License*: 
     - Access right: Specify who has access to your data:  
-      - Open access: anybody can access your data  
-      - Embargoed access: your data will become open access after a date you specify  
-      - Restricted access: your data are visible only under your conditions  
-      - Closed access: your data are visible only to you  
-    License: See [here](https://github.com/QMSKI/TransparentQMSKI/wiki/How-to:-Choose-a-License) how to choose a license
-  - Fill out the remaining recommended and optional fields - they are self-explanatory 
+      - Open access: Anybody can access your data  
+      - Embargoed access: Your data will become open access after a date you specify  
+      - Restricted access: Your data are visible only under your conditions  
+      - Closed access: Your data are visible only to you  
+    - License: See [here](https://github.com/QMSKI/TransparentQMSKI/wiki/How-to:-Choose-a-License) how to choose a license
+  - Fill out the remaining fields - they are self-explanatory 
   
 **Notes**:  
 - You can save several time by clicking `Save` at the top or bottom of the page  
