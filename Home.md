@@ -5,7 +5,7 @@ As a community, QMSKI aims to define concrete steps to create a standard framewo
 The guidelines in this wiki represent the first concrete steps. The aim of this guidelines is to provide researchers practical information on how to conduct open and reproducible research to:  
 - Compare new and existing methods  
 - Collaborate to extend existing methods 
-- Build on the work of other researchers with confidence and efficiency  
+- Build on previous work with confidence and efficiency  
 
 
 Content of the **Transparent QMSKI** wiki  
