@@ -100,6 +100,13 @@ Once you have published your data, in the left banner (top), you can:
 
 <a name="github_code"></a>
 ## Upload code from GitHub
+  
+- Go to https://zenodo.org/account/settings/github/ and activate your repository by switching the right button to `ON`
+- Go to your GitHub repository and create a release:  
+  - Click on `releases in the middle horizontal tab
+  - Click `Create a new release`  
+  - Enter 
+
 
 
 ### References    
