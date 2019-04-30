@@ -103,7 +103,7 @@ Once you have published your data, in the left banner (top), you can:
 
 Zenodo allows you to automatically upload your software from GitHub to get a DOI and make your software citable.
   
-- Go to https://zenodo.org/account/settings/github/ and activate your repository by switching the right button to `ON`:   
+- Go to https://zenodo.org/account/settings/github/ and activate the link to your GitHub repository by switching the right button to `ON`:   
   <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_github1.png" alt="zenodo_github1" width="450"/>  
 
 - Go to your GitHub repository and create a release:  
@@ -118,7 +118,7 @@ Zenodo allows you to automatically upload your software from GitHub to get a DOI
     - Software title  
     <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/github_release3.png" alt="github_release2" width="450"/>  
      
-- Go back to Zenodo, click on your repository and get your DOI and badge: 
+- Go back to Zenodo (https://zenodo.org/account/settings/github/), click on your repository and get your DOI:
   <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_github2.png" alt="zenodo_github2" width="450"/> 
 
 
