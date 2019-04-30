@@ -82,7 +82,7 @@ The Zenodo home page is composed of three parts:
 Once you have published your data, in the left banner (bottom), you can:  
 - Get your DOI badge (purple rectangle): By clicking on the DOI badge, you get HTML, md, etc., code to insert the badge in your website or documents
 - See the DOI of the current version of your data, or of the whole dataset (red square)  
-- See your data citation in natural text and download citation files (blue square)    
+- See your data citation and download citation files (blue square)    
 
 <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_citations.png" alt="zenodo_citations" width="350"/>   
 
