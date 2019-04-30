@@ -79,7 +79,7 @@ The Zenodo home page is composed of three parts:
 <a name="data_citation"></a> 
 ## DOI and citations  
 
-In the bottom of the left banner, you can:  
+Once you have published your data, in the left banner (bottom), you can:  
 - Get your DOI badge (purple rectangle): By clicking on the DOI badge, you get HTML, md, etc., code to insert the badge in your website or documents
 - See the DOI of the current version of your data, or of the whole dataset (red square)  
 - See your data citation in natural text and download citation files (blue square)    
@@ -91,10 +91,10 @@ In the bottom of the left banner, you can:
 <a name="edit_stats"></a>
 ## Edit metadata, add new data version, and view data statistics
 
-In the top of the left banner, you can:   
+Once you have published your data, in the left banner (top), you can: 
 - Edit your metadata (red square): Click `Edit` and change your metadata where needed. `Save` before closing  
-- Create a new version of your data (red square): Click `New version` and upload a new version of your data, follow the [upload instruction](#upload_data)  
-- See you data statistics (purple square): See the number of views and downloads and more details by clicking `See more details`
+- Create a new version of your data (red square): Click `New version` and upload a new version of your data  following the [upload instruction](#upload_data)  
+- See you data statistics (purple square): See the number of views, downloads, and more information by clicking `See more details`
 
 <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_edit_stats.png" alt="zenodo_edit_stats" width="350"/>  
 
