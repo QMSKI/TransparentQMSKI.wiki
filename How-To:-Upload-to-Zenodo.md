@@ -120,11 +120,11 @@ Zenodo allows you to automatically upload your software from GitHub to get a DOI
      
 - Go back to Zenodo (https://zenodo.org/account/settings/github/), click on your repository: 
   - Get your DOI badge for your website, documents, etc.  
-  - Click the DOI link
+  - Click the DOI link  
     <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_github2.png" alt="zenodo_github2" width="450"/> 
-  - Once in your data page, click `Edit` to fill out your metadata. Make sure to: 
+  - Once in your new data page, click `Edit` to fill out your metadata. Make sure to: 
     - Add the QMKSI community  
-    - Add the license  
+    - Add the [license](https://github.com/QMSKI/TransparentQMSKI/wiki/How-to:-Choose-a-License) 
     - `Save` and `Publish`
 
 
