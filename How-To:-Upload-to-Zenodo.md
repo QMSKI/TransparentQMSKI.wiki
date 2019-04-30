@@ -60,7 +60,7 @@ The Zenodo home page is composed of three parts:
   - Once your data is uploaded, click `Save` (top-right)
   - Once the upload of all your data is completed, you can publish them by clicking `Publish`. Note that publishing the data is an irreversible step: You cannot un-publish your data. Data get a digital object identifier (DOI) once they get published, and thus become permanent. If you need to modify your data, you can create a [new version of your dataset](#edit_stats)  
 - Fill out the metadata information (purple square):  
-  - *Communities*: Type `QMKSI`. Zenodo will send a request to us and we will accept your data as part of our community data. Being part of the community means that your data will be listed when typing `QMKSI` in the Zenodo `Search` button  
+  - <a name="community"></a>*Communities*: Type `QMKSI`. Zenodo will send a request to us and we will accept your data as part of our community data. Being part of the community means that your data will be listed when typing `QMKSI` in the Zenodo `Search` button  
   - *Upload type*: Choose your data type: Publication, poster, presentation, dataset, ...  
   - *Basic information*: These fields are self-explanatory. Note that you can reserve a DOI before publishing your data, and, for example, use it while preparing your manuscript
   - *License*: 
@@ -123,7 +123,7 @@ Zenodo allows you to automatically upload your software from GitHub to get a DOI
   - Click the DOI link  
     <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_github2.png" alt="zenodo_github2" width="450"/> 
   - Once in your new data page, click `Edit` to fill out your metadata. Make sure to: 
-    - Add the QMKSI community  
+    - Add the [`QMKSI` community](#community)   
     - Add the [license](https://github.com/QMSKI/TransparentQMSKI/wiki/How-to:-Choose-a-License) 
     - `Save` and `Publish`
 
