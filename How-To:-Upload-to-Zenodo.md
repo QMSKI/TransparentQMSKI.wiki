@@ -106,9 +106,9 @@ Once you have published your data, in the left banner (top), you can:
 
 - Go to your GitHub repository and create a release:  
   - Click `releases` in the middle horizontal tab  
-    [[https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/github_release1.png]]  
+    <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/github_release1.png" alt="github_release1" width="350"/> 
   - Click `Create a new release`  
-    [[https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/github_release2.png]]    
+    <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/github_release2.png" alt="github_release2" width="350"/> 
   - Enter 
 
 
