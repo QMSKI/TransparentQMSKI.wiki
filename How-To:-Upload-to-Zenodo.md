@@ -101,10 +101,14 @@ Once you have published your data, in the left banner (top), you can:
 <a name="github_code"></a>
 ## Upload code from GitHub
   
-- Go to https://zenodo.org/account/settings/github/ and activate your repository by switching the right button to `ON`
+- Go to https://zenodo.org/account/settings/github/ and activate your repository by switching the right button to `ON`  
+  [[https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/zenodo_github.png]]  
+
 - Go to your GitHub repository and create a release:  
-  - Click on `releases in the middle horizontal tab
+  - Click `releases` in the middle horizontal tab  
+    [[https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/github_release1.png]]  
   - Click `Create a new release`  
+    [[https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/github_release2.png]]    
   - Enter 
 
 
