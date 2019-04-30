@@ -9,7 +9,7 @@
 
 <a name="what_is_Zenodo"></a>
 ## What is Zenodo? 
-[Zenodo](https://zenodo.org) is an open-access data repository developed under the European OpenAIRE program and maintained by CERN in Geneva, Switzerland. Researchers can deposit data, software, reports, presentation, and other outputs of their work [[1](#ref_wiki)].   
+[Zenodo](https://zenodo.org) is an open-access data repository developed under the European OpenAIRE program and maintained by CERN in Geneva, Switzerland. On Zenodo, researchers can deposit data, software, reports, presentation, and other outputs of their work [[1](#ref_wiki)].   
 
 Pros of Zenodo:  
 - It is free  
