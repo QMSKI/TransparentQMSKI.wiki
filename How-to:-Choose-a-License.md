@@ -18,7 +18,7 @@ Creative commons license are created by a combination of symbols:
 
 <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_ND.png" alt="license_ND" width="35"/> No derivatives: You do *not* want others to change your material
 
-<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_SA.png" alt="license_SA" width="35"/> Share alike: You want others to share with your same license
+<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_SA.png" alt="license_SA" width="35"/> Share alike: You want others to share your material with your same license
 
 The combination of these parameters makes your license:     
 
