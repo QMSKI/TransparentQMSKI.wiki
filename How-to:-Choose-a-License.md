@@ -20,6 +20,10 @@ Creative commons license are created by a combination of symbols:
 
 <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_SA.png" alt="license_SA" width="35"/> Share alike: You want others to share with your same license
 
+The combination of these parameters makes your license:     
+
+<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_combination.png" alt="license_SA" width="500"/>
+(Reproduced from https://www.youtube.com/watch?v=8YkbeycRa2A)
 
 
 You can create your own license replying to the questions on this webpage. They provide you the code to put in your website or the picture
