@@ -1,6 +1,6 @@
 ** PAGE UNDER CONSTRUCTION ** 
 
-The material you put online is automatically protected by copyright. To allow other researchers to reuse your material, you have to add a license.  
+The material you put online is automatically protected by copyright. To allow others to reuse your material, you need to add a license.  
 
 There are two main groups of licenses:  
 - [Licenses for research outputs: data, papers, presentations, etc.](#other_license)
