@@ -10,17 +10,15 @@ There are two main groups of licenses:
 The most commonly used license for creative work are the [Creative Commons](https://creativecommons.org/) licenses. 
 Creative commons license are created by a combination of symbols:  
 
-<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_CC.png" alt="license_CC" width="35"/> Creative Commons:
+<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_CC.png" alt="license_CC" width="35"/> Creative Commons: You are using a Creative Commons license
 
-<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_BY.png" alt="license_CC" width="35"/> Attribution:
+<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_BY.png" alt="license_CC" width="35"/> Attribution: You want others to cite your material
 
-   
+<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_NC.png" alt="license_NC" width="35"/> Non commercial: You do *not* want others to use your material for commercial purpose   
 
-<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_NC.png" alt="license_NC" width="35"/> Non commercial:   
+<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_ND.png" alt="license_ND" width="35"/> No derivatives: You do *not* want others to change your material
 
-<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_ND.png" alt="license_ND" width="35"/> No derivatives:
-
-<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_SA.png" alt="license_SA" width="35"/> No derivatives:
+<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_SA.png" alt="license_SA" width="35"/> Share alike: You want others to share with your same license
 
 
 
