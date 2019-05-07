@@ -8,7 +8,10 @@ There are two main groups of licenses:
 
 # Licenses for research outputs <a name="other_license"></a>
 The most commonly used license for creative work are the [Creative Commons](https://creativecommons.org/) licenses. 
-Creative commons license are created by a combination of symbols. You can create your own license replying to the questions on this webpage. They provide you the code to put in your website or the picture
+Creative commons license are created by a combination of symbols:
+- Attribution: 
+
+You can create your own license replying to the questions on this webpage. They provide you the code to put in your website or the picture
 
 Note: Creative commons licenses are usually not used for code because they do not specify what to do with source code 
 
