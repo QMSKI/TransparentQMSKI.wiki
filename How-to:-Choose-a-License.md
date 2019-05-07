@@ -9,7 +9,7 @@ There are two main groups of licenses:
 # Licenses for research outputs <a name="other_license"></a>
 The most commonly used license for creative work are the [Creative Commons](https://creativecommons.org/) licenses. 
 Creative commons license are created by a combination of symbols:
-- Attribution: 
+- Attribution: [[https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/licence_NC.png]]
 
 You can create your own license replying to the questions on this webpage. They provide you the code to put in your website or the picture
 
