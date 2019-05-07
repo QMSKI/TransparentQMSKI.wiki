@@ -22,7 +22,8 @@ Creative commons license are created by a combination of symbols:
 
 The combination of these parameters makes your license:     
 
-<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_combination.png" alt="license_SA" width="500"/>
+<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_combination.png" alt="license_SA" width="500"/>  
+
 (Reproduced from https://www.youtube.com/watch?v=8YkbeycRa2A)
 
 
