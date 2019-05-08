@@ -6,7 +6,8 @@ There are two main groups of licenses:
 - [Licenses for research outputs: data, papers, presentations, etc.](#other_license)
 - [Licenses for code](#code_license)
 
-# Licenses for research outputs <a name="other_license"></a>
+<a name="other_license"></a>
+# Licenses for research outputs 
 The most commonly used license for creative work are the [Creative Commons](https://creativecommons.org/) licenses. 
 Creative commons license are created by a combination of symbols:  
 
