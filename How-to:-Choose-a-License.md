@@ -44,5 +44,5 @@ Accurate description of software licenses is provided at [choosealicense](https:
 
 
 *Notes*
-- When you want to reuse code in your software, see the license to check under which conditions you can release your software   
+- When you want to reuse existing code in your software, check its license to see under which conditions you can release your software   
 - Add your license in each file of your software
