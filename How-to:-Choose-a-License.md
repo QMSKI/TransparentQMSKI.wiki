@@ -33,8 +33,15 @@ To create your license:
 - See your license in `Selected Licenses`  
 - Copy name, symbol, or code in `Have a web page`? and add it to your document (e.g. presentation, website, etc.) 
 
-*Note*: Creative Commons licenses are not recommended for software because they do not contain specifications for source code 
+*Note*  
+- Creative Commons licenses are not recommended for software because they do not contain specifications for source code 
 
 
 # Licenses for code <a name="code_license"></a>
-Things to keep in mind: When you use somebody's else code, check their license and thus what you can do with your code
+
+
+<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_code.png" alt="license_SA" width="500"/> 
+
+*Note*
+- When you want to use already developed code in your software, see the license to check under which conditions you can release your software   
+- Add your license in each file of your software
