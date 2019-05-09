@@ -1,5 +1,3 @@
- ** PAGE UNDER CONSTRUCTION **
-
 Basic: 
 - [What is Zenodo?](#what_is_Zenodo)  
 - [How does Zenodo look like?](#how_does_zenodo_look_like)   
