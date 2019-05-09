@@ -7,7 +7,7 @@ Basic
 - [Tips and tricks](#tips_tricks)
 
 Advanced 
-- [Making your workflow reproducible: Automatic data download, data tidying, and dependences](#dependences) 
+- [Making your workflow reproducible: Automatic data download, data tidying, and dependences](#reproducibility) 
 - [Mixing python and R](#mixing_python_r)  
 - [Extensions](#extensions)  
 - [Slides for presentations](#presentations)
@@ -29,11 +29,22 @@ The easiest way to install Jupyter notebook is through [Anaconda](https://www.an
 <a name="tips_tricks"></a>
 ## Tips and tricks
 
-<a name="Dependences"></a>
+<a name="reproducibility"></a>
 ## Making your workflow reproducible: Automatic data download, data tidying, and dependences
-When you release your Jupyter notebook, you want it to be fully reproducible: One has to be able to run the cells without having to download nor modify data, and to be able to reproduce the computational environment you used.
+When you release your Jupyter notebook, you want it to be fully reproducible: Another researcher has to be able to run the cells without having to download nor modify data, and s/he has to be able to reproduce the computational environment you used.
 
 #### Automatic data download  
+Once you are ready to release your project, you can upload your data to Zenodo. In your notebook, you can download the data on Zenodo adapting this code:  
+```
+import wget
+
+zenodo_URL      = "https://zenodo.org/record/2583184/files/" # substitute 2583184 with the last part of your Zenodo DOI (e.g. 10.5281/zenodo.2583184)
+file_name       = "inHouse_segmented.zip" 
+local_directory = "/Users/sbonaretti/Desktop/"
+
+wget.download(zenodo_URL + file_name, local_directory) 
+
+``` 
 
 
 #### Data tidying
