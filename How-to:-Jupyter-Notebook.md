@@ -52,7 +52,7 @@ Another researcher will be able to automatically download your data in his/her w
 
 
 #### Data tidying  
-Consider your notebook as a workflow that reads raw data and outputs derived data. In many cases, input raw data need some processing, e.g. column deletion, conversion of measurement units, etc. Data tidying has to be reproducible and thus should be performed in the notebook.
+Consider your notebook as a workflow that reads raw data as input and outputs derived data. In many cases, input raw data need some processing, e.g. column deletion, conversion of measurement units, etc. Data tidying has to be reproducible and thus should be performed in the notebook.
 When your input data is in a tabular form (e.g. .xlsx, .csv), you can use the python library [pandas](https://pandas.pydata.org/pandas-docs/stable/index.html#) to import and tidy the data. For example:  
 ```
 import pandas  as pd
@@ -64,8 +64,6 @@ dataframe = pd.read_csv(file_name.csv)
 data = dataframe.loc[:, ["subject_ID"]]
 
 ```
-
-
 
 #### Dependences
 To make code reproducible, it is important to specify dependences. Versions of packages can change over time and functions can work differently after major updates.  
