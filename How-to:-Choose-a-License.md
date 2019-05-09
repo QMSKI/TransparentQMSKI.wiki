@@ -36,8 +36,11 @@ To create your license:
 *Note*  
 - Creative Commons licenses are not recommended for software because they do not contain specifications for source code 
 
+<a name="code_license"></a>
+# Licenses for code  
 
-# Licenses for code <a name="code_license"></a>
+
+
 
 
 <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_code.png" alt="license_SA" width="500"/> 
