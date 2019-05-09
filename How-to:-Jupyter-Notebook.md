@@ -61,7 +61,7 @@ import pandas  as pd
 dataframe = pd.read_csv(file_name.csv) 
 
 # get only the column "subject_ID" 
-data = dataframe.loc[:, ["subject_ID"]
+data = dataframe.loc[:, ["subject_ID"]]
 
 ```
 
