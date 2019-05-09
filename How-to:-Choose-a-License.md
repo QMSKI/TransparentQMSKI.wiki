@@ -38,13 +38,13 @@ To create your license:
 
 <a name="code_license"></a>
 # Licenses for code  
-
-
-
-
+There are several licenses for software with different permissions, conditions, and limitations:
 
 <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_code.png" alt="license_SA" width="500"/> 
 
-*Note*
+Accurate description of software licenses is provided at [choosealicense](https://choosealicense.com/licenses/). 
+
+
+*Notes*
 - When you want to reuse code in your software, see the license to check under which conditions you can release your software   
 - Add your license in each file of your software
