@@ -31,7 +31,7 @@ The easiest way to install Jupyter notebook is through [Anaconda](https://www.an
 
 <a name="reproducibility"></a>
 ## Making your workflow reproducible: Automatic data download, data tidying, and dependences
-When you release your Jupyter notebook, you want it to be fully reproducible: Another researcher has to be able to run the cells without downloading nor modifying data, and s/he has to be able to reproduce the computational environment you used.
+When you release your Jupyter notebook, you want it to be fully reproducible: Another researcher has to be able to run the cells without downloading nor modifying data, and s/he has to be able to reproduce the computational environment you used. Some more inputs on how to make your notebook reproducible are here [[1]](#1)
 
 #### Automatic data download  
 Once you are ready to release your project, [upload your data to Zenodo](https://github.com/QMSKI/TransparentQMSKI/wiki/How-To:-Upload-to-Zenodo). 
@@ -40,7 +40,7 @@ In your notebook, add and adapt these lines:
 ```
 import wget
 
-zenodo_URL      = "https://zenodo.org/record/2583184/files/" # 2583184 with the last part of the Zenodo DOI
+zenodo_URL      = "https://zenodo.org/record/2583184/files/" # 2583184 is the last part of the Zenodo DOI
 file_name       = "inHouse_segmented.zip" 
 local_directory = "./"
 
@@ -48,10 +48,24 @@ wget.download(zenodo_URL + file_name, local_directory)
 
 ``` 
 
-Your data will be automatically download in your notebook directory.
+Another researcher will be able to automatically download your data in his/her working directory.
 
 
-#### Data tidying
+#### Data tidying  
+Consider your notebook as a workflow that reads raw data and outputs derived data. In many cases, input raw data need some processing, e.g. column deletion, conversion of measurement units, etc. Data tidying has to be reproducible and thus should be performed in the notebook.
+When your input data is in a tabular form (e.g. .xlsx, .csv), you can use the python library [pandas](https://pandas.pydata.org/pandas-docs/stable/index.html#) to import and tidy the data. For example:  
+```
+import pandas  as pd
+
+# read the tabular file
+dataframe = pd.read_csv(file_name.csv) 
+
+# get only the column "subject_ID" 
+data = dataframe.loc[:, ["subject_ID"]
+
+```
+
+
 
 #### Dependences
 To make code reproducible, it is important to specify dependences. Versions of packages can change over time and functions can work differently after major updates.  
@@ -71,3 +85,8 @@ Note that packages are listed separated by comma and without space in between
 
 <a name="presentations"></a>
 ## Slides for presentations
+
+
+### References  
+<a name="1"></a>
+Rules et al. [Ten Simple Rules for Reproducible Research in Jupyter Notebooks](https://arxiv.org/pdf/1810.08055). 2018
