@@ -1,5 +1,3 @@
-** PAGE UNDER CONSTRUCTION ** 
-
 The material you share online is automatically protected by copyright. To allow others to reuse your material, you have to add a license.  
 
 There are two main groups of licenses:  
