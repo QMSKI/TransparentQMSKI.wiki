@@ -43,5 +43,5 @@ To create your license:
 <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/license_code.png" alt="license_SA" width="500"/> 
 
 *Note*
-- When you want to use already developed code in your software, see the license to check under which conditions you can release your software   
+- When you want to reuse code in your software, see the license to check under which conditions you can release your software   
 - Add your license in each file of your software
