@@ -69,7 +69,7 @@ The Zenodo home page is composed of three parts:
       - Embargoed access: Your data will become open access after a date you specify  
       - Restricted access: Your data are visible only under your conditions  
       - Closed access: Your data are visible only to you  
-    - License: See [here](https://github.com/QMSKI/TransparentQMSKI/wiki/How-to:-Choose-a-License) how to choose a license
+    - License: Start typing the license you want and select the autofill suggestion. If you need guidelines on how to choose a license, see [here](https://github.com/QMSKI/TransparentQMSKI/wiki/How-to:-Choose-a-License) 
   - Fill out the remaining fields - they are self-explanatory 
   
 **Notes**:  
