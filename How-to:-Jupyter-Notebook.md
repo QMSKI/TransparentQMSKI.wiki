@@ -4,10 +4,12 @@ Basic
 - [What is Jupyter notebook?](#what_is_jupyter)
 - [Install and launch Jupyter notebook](#install_jupyter)
 - [Writing code and running cells](#running_cells)
+- [Creating the narrative](#narrative)
 - [Tips and tricks](#tips_tricks)
 
 Advanced 
 - [Making your workflow reproducible: Automatic data download, data tidying, and dependences](#reproducibility) 
+- [Increasing interactivity with widgets](#widgets) 
 - [Mixing python and R](#mixing_python_r)  
 - [Extensions](#extensions)  
 - [Slides for presentations](#presentations)
@@ -25,6 +27,9 @@ The easiest way to install Jupyter notebook is through [Anaconda](https://www.an
 
 <a name="running_cells"></a>
 ## Writing code and running cells
+
+<a name="narrative"></a>
+## Creating the narrative
 
 <a name="tips_tricks"></a>
 ## Tips and tricks
@@ -74,6 +79,8 @@ Dependences are commonly declared at the end of a notebook. The magic extension 
 
 Note that packages are listed separated by comma and without space in between
 
+<a name="widgets"></a>
+## Increasing interactivity with widgets
 
 <a name="mixing_python_r"></a>
 ## Mixing python and R
