@@ -81,7 +81,7 @@ Note that packages are listed separated by comma and without space in between
 
 <a name="widgets"></a>
 ## Increasing interactivity with widgets
-Widgets are the elements of a graphical user interface (GUI), such as radio buttons, dropdown menus, sliders, etc. 
+Widgets are elements commonly found in graphical user interfaces (GUIs), such as radio buttons, dropdown menus, sliders, etc.   
 A great introduction with code examples is [here](https://towardsdatascience.com/bring-your-jupyter-notebook-to-life-with-interactive-widgets-bc12e03f0916) 
 
 <a name="mixing_python_r"></a>
