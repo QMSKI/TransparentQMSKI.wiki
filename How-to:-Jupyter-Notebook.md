@@ -30,6 +30,9 @@ The easiest way to install Jupyter notebook is through [Anaconda](https://www.an
 
 <a name="narrative"></a>
 ## Creating the narrative
+[description]  
+Examples of how to create great narratives are in [A gallery of interesting Jupyter notebooks](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks)
+
 
 <a name="tips_tricks"></a>
 ## Tips and tricks
