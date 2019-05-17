@@ -13,6 +13,7 @@ Advanced
 - [Mixing python and R](#mixing_python_r)  
 - [Extensions](#extensions)  
 - [Slides for presentations](#presentations)
+- [Upgrading to the latest version](#upgrade)
 
 <a name="what_is_jupyter"></a>
 ## What is Jupyter notebook?  
@@ -96,6 +97,13 @@ A great introduction with code examples is [here](https://towardsdatascience.com
 <a name="presentations"></a>
 ## Slides for presentations
 
+
+<a name="upgrade"></a>
+## Upgrading to the latest version
+In terminal, type: 
+```
+conda install -c conda-forge jupyterlab
+```
 
 ### References  
 <a name="1"></a>
