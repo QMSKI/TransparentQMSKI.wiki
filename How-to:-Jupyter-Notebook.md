@@ -104,6 +104,7 @@ In terminal, type:
 ```
 conda install -c conda-forge jupyterlab
 ```
+If using ipywidgets, upgrade for version compatibility with the appropriate [command](https://github.com/jupyter-widgets/ipywidgets/tree/master/packages/jupyterlab-manager#version-compatibility)
 
 ### References  
 <a name="1"></a>
