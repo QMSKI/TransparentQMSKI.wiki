@@ -36,7 +36,8 @@ Examples of how to create great narratives are in [A gallery of interesting Jupy
 
 
 <a name="tips_tricks"></a>
-## Tips and tricks
+## Tips and tricks  
+- Showing line number in cells: `View` -> `Show Line Numbers`
 
 <a name="reproducibility"></a>
 ## Making your workflow reproducible: Automatic data download, data tidying, and dependences
