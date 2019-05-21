@@ -44,7 +44,7 @@ Examples of how to create great narratives are in [A gallery of interesting Jupy
 - Indent lines: 
   - In: select lines + `tab` 
   - Out: select lines + `shift` + `tab`  
-- Merge or split cell: 
+- Merge or split cells: 
   - Merge: Select the cells you want to merge, then then in the top bar click `Edit` -> `Merge selected cell`
   - Split: Click where you want to split your cell, then in the top bar click `Edit` -> `Split cell`
 
