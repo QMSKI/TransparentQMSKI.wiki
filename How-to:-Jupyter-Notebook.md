@@ -39,7 +39,8 @@ Examples of how to create great narratives are in [A gallery of interesting Jupy
 
 <a name="tips_tricks"></a>
 ## Tips and tricks  
-- Showing line number in cells: In the top bar, click `View` -> `Show Line Numbers`
+- Showing line number in cells: In the top bar, click `View` -> `Show Line Numbers`  
+- Comment out or uncomment lines: select lines + `control` + `/`
 
 <a name="reproducibility"></a>
 ## Making your workflow reproducible: Automatic data download, data tidying, and dependences
