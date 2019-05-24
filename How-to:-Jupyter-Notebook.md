@@ -2,7 +2,7 @@
 
 Basic  
 - [What is Jupyter notebook?](#what_is_jupyter)
-- [Install and launch Jupyter notebook](#install_jupyter)
+- [Install and launch JupyterLab](#install_jupyter)
 - [Writing code and running cells](#running_cells)
 - [Creating the narrative](#narrative)
 - [Tips and tricks](#tips_tricks)
@@ -20,17 +20,17 @@ Advanced
 [Jupyter notebook](https://jupyter.org/) is a web application used to create documents containing narrative, live code, and visualizations. It is one of the most used tools to create reproducible workflows.
 
 <a name="install_jupyter"></a>
-## Install and launch Jupyter notebook   
+## Install and launch JupyterLab
 The easiest way to install Jupyter notebook is through [Anaconda](https://www.anaconda.com/), a distribution of python and R:  
 - [Download](https://www.anaconda.com/distribution/) the latest version of Anaconda (unless you have different requirements for your project)  
 - Install Anaconda following the specifics for your operating system 
 - Launch Anaconda:   
   <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/anaconda.png" alt="anaconda" width="450"/>  
   Anaconda includes various software and application. For the python environment, in the first row you can see (from right to left):  
-  - Spyder: It is a python integrated development environment (IDE), very similar to Matlab  
-  - IPython: It is the first generation of computational notebooks  
-  - Jupyter notebook: It is the second generation of computational notebooks  
-  - JupyterLab: It is the third generation of computational notebooks
+  - Spyder: A python integrated development environment (IDE), very similar to Matlab  
+  - IPython: First generation of computational notebooks  
+  - Jupyter notebook: Second generation of computational notebooks  
+  - JupyterLab: Third generation of computational notebooks
 - Launch JupyterLab
 
 
