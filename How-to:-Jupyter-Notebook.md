@@ -26,7 +26,13 @@ The easiest way to install Jupyter notebook is through [Anaconda](https://www.an
 - Install following the specifics for your operating system 
 - Launch Anaconda:   
   <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/anaconda.png" alt="anaconda" width="450"/>  
-  It encapsulate 
+  Anaconda includes various software and application. For the python environment, in the first row you can see (from right to left):  
+  - Spyder: It is a python integrated development environment (IDE), very similar to Matlab  
+  - IPython: It is the first generation of computational notebooks  
+  - Jupyter notebook: It is the second generation of computational notebooks  
+  - JupyterLab: It is the third generation of computational notebooks
+- Launch JupyterLab
+
 
 <a name="running_cells"></a>
 ## Writing code and running cells
