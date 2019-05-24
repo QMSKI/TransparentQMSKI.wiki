@@ -2,7 +2,8 @@
 
 Basic  
 - [What is Jupyter notebook?](#what_is_jupyter)
-- [Install and launch JupyterLab](#install_jupyter)
+- [Install and launch JupyterLab](#install_jupyter)  
+- [How does JupyterLab look like?](#jupyterlab_look)  
 - [Writing code and running cells](#running_cells)
 - [Creating the narrative](#narrative)
 - [Tips and tricks](#tips_tricks)
@@ -32,6 +33,9 @@ The easiest way work with Jupyter notebooks is through [Anaconda](https://www.an
   - Jupyter notebook: Second generation of computational notebooks  
   - JupyterLab: Third generation of computational notebooks
 - Launch JupyterLab
+
+<a name="jupyterlab_look"></a>
+## How does JupyterLab look like?
 
 
 <a name="running_cells"></a>
