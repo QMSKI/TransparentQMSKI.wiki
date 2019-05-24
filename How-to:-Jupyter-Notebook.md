@@ -21,7 +21,7 @@ Advanced
 
 <a name="install_jupyter"></a>
 ## Install and launch JupyterLab
-The easiest way to install Jupyter notebook is through [Anaconda](https://www.anaconda.com/), a distribution of python and R:  
+The easiest way work with Jupyter notebooks is through [Anaconda](https://www.anaconda.com/), a distribution of python and R:  
 - [Download](https://www.anaconda.com/distribution/) the latest version of Anaconda (unless you have different requirements for your project)  
 - Install Anaconda following the specifics for your operating system 
 - Launch Anaconda:   
