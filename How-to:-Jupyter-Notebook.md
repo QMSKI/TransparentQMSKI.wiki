@@ -45,7 +45,7 @@ Explore:
 
 Open your notebook by clicking on "Python 3" under "Notebook" (red)
 
-Right click on the notebook name to change its name. Explore the other possible actions:  
+Right click on the notebook name to change its name (red). Explore the other possible actions:  
 <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/jupyter_lab2.png" alt="jupyter_lab2" width="450"/> 
  
 
