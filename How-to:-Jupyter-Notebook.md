@@ -36,9 +36,13 @@ The easiest way work with Jupyter notebooks is through [Anaconda](https://www.an
 
 <a name="jupyterlab_look"></a>
 ## How does JupyterLab look like?
-When you launch JupyterLab, you see something similar to this:  
+When you launch JupyterLab, you see something similar to this in your browser:  
 <img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/jupyter_lab1.png" alt="jupyter_lab1" width="450"/>
-
+Explore: 
+- Top bar with file commands (green)  
+- Lateral panel showing your directory. Navigate to your working directory in the blue square   
+Open your notebook by clicking on "Python 3" under "Notebook" (red)
+ 
 
 <a name="running_cells"></a>
 ## Writing code and running cells
