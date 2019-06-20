@@ -114,6 +114,10 @@ A great introduction with code examples is [here](https://towardsdatascience.com
 <a name="extensions"></a>
 ## Extensions
 
+Interesting links:  
+- [Collection](https://jupyter-contrib-nbextensions.readthedocs.io/en/latest/) of Jupyter extensions
+- [Summary](https://blog.jupyter.org/99-ways-to-extend-the-jupyter-ecosystem-11e5dab7c54 of Jupyter extensions
+
 <a name="presentations"></a>
 ## Slides for presentations
 
