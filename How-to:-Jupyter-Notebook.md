@@ -122,7 +122,8 @@ For medical imaging, an interesting widget is [itkwidget](https://github.com/Ins
 ```
 pip install itkwidgets
 jupyter labextension install @jupyter-widgets/jupyterlab-manager itk-jupyter-widgets
-```
+```  
+Restart JupyterLab if it the visualization does not occur
 
 
 <a name="mixing_python_r"></a>
