@@ -92,7 +92,8 @@ dataframe = pd.read_csv(file_name.csv)
 # get only the column "subject_ID" 
 data = dataframe.loc[:, ["subject_ID"]]
 
-```
+```  
+If you data is in a Google sheet file, [here](https://twitter.com/choldgraf/status/1141436794359046144) is how to import it in the notebook
 
 #### Dependences
 To make code reproducible, it is important to specify dependences. Versions of packages can change over time and functions can work differently after major updates.  
