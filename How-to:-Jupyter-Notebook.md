@@ -108,6 +108,23 @@ Note that packages are listed separated by comma and without space in between
 Widgets are elements commonly found in graphical user interfaces (GUIs), such as radio buttons, dropdown menus, sliders, etc.   
 A great introduction with code examples is [here](https://towardsdatascience.com/bring-your-jupyter-notebook-to-life-with-interactive-widgets-bc12e03f0916). 
 
+To install widgets, in the terminal type
+```
+pip install ipywidgets
+jupyter nbextension enable --py widgetsnbextension
+jupyter labextension install @jupyter-widgets/jupyterlab-manager  
+```
+Restart JupyterLab if it the visualization does not occur
+
+
+For medical imaging, an interesting widget is [itkwidget](https://github.com/InsightSoftwareConsortium/itk-jupyter-widgets), which allows 3D visualization. To install itkwidget, in therminal type:
+
+```
+pip install itkwidgets
+jupyter labextension install @jupyter-widgets/jupyterlab-manager itk-jupyter-widgets
+```
+
+
 <a name="mixing_python_r"></a>
 ## Mixing python and R
 
@@ -116,7 +133,7 @@ A great introduction with code examples is [here](https://towardsdatascience.com
 
 Interesting links:  
 - [Collection](https://jupyter-contrib-nbextensions.readthedocs.io/en/latest/) of Jupyter extensions
-- [Summary](https://blog.jupyter.org/99-ways-to-extend-the-jupyter-ecosystem-11e5dab7c54 of Jupyter extensions
+- [Summary](https://blog.jupyter.org/99-ways-to-extend-the-jupyter-ecosystem-11e5dab7c54) of Jupyter extensions
 
 <a name="presentations"></a>
 ## Slides for presentations
