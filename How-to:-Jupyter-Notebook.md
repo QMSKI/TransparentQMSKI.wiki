@@ -36,8 +36,8 @@ The easiest way work with Jupyter notebooks is through [Anaconda](https://www.an
 
 <a name="jupyterlab_look"></a>
 ## How does JupyterLab look like?
-Once you have launched JupyterLab, you will see something similar to this:  
-<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/Jupyter_lab1.png" alt="Jupyter_lab1" width="450"/>
+When you launch JupyterLab, you see something similar to this:  
+<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/jupyter_lab1.png" alt="jupyter_lab1" width="450"/>
 
 
 <a name="running_cells"></a>
