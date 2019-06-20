@@ -93,7 +93,7 @@ dataframe = pd.read_csv(file_name.csv)
 data = dataframe.loc[:, ["subject_ID"]]
 
 ```  
-If you data is in a Google sheet file, [here](https://twitter.com/choldgraf/status/1141436794359046144) is how to import it in the notebook
+If you tabular data is in a Google Sheet file, [here](https://twitter.com/choldgraf/status/1141436794359046144) is how to import it in the notebook
 
 #### Dependences
 To make code reproducible, it is important to specify dependences. Versions of packages can change over time and functions can work differently after major updates.  
