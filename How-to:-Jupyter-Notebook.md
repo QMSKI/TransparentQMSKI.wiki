@@ -105,10 +105,9 @@ Note that packages are listed separated by comma and without space in between
 
 <a name="widgets"></a>
 ## Increasing interactivity with widgets
-Widgets are elements commonly found in graphical user interfaces (GUIs), such as radio buttons, dropdown menus, sliders, etc.   
-A great introduction with code examples is [here](https://towardsdatascience.com/bring-your-jupyter-notebook-to-life-with-interactive-widgets-bc12e03f0916). 
+Widgets are elements commonly found in graphical user interfaces (GUIs), such as radio buttons, dropdown menus, sliders, etc. A great introduction with code examples is [here](https://towardsdatascience.com/bring-your-jupyter-notebook-to-life-with-interactive-widgets-bc12e03f0916). 
 
-To install widgets, in the terminal type
+To install widgets, go to terminal and type:
 ```
 pip install ipywidgets
 jupyter nbextension enable --py widgetsnbextension
@@ -117,7 +116,7 @@ jupyter labextension install @jupyter-widgets/jupyterlab-manager
 Restart JupyterLab if it the visualization does not occur
 
 
-For medical imaging, an interesting widget is [itkwidget](https://github.com/InsightSoftwareConsortium/itk-jupyter-widgets), which allows 3D visualization. To install itkwidget, in therminal type:
+For medical imaging, an interesting widget is [itkwidget](https://github.com/InsightSoftwareConsortium/itk-jupyter-widgets). It allows 3D visualization with various colormaps. To install itkwidget, go to terminal and type:
 
 ```
 pip install itkwidgets
