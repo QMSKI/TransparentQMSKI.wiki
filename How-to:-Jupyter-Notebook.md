@@ -44,6 +44,9 @@ Explore:
 - Lateral panel showing your directory. Navigate to your working directory in the blue square     
 
 Open your notebook by clicking on "Python 3" under "Notebook" (red)
+
+Right click on the notebook name to change its name. Explore the other possible actions:  
+<img src="https://github.com/QMSKI/TransparentQMSKI/blob/master/figures/jupyter_lab2.png" alt="jupyter_lab2" width="450"/> 
  
 
 <a name="running_cells"></a>
