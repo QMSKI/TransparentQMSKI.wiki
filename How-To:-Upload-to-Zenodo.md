@@ -1,9 +1,4 @@
-<iframe width="560" height="315"
-src="https://www.youtube.com/embed/S1qK_TA52e4" 
-frameborder="0" 
-allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" 
-allowfullscreen></iframe>
-
+A tutorial video is [here](https://www.youtube.com/watch?v=S1qK_TA52e4)
 
    
 Basic: 
