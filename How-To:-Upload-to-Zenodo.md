@@ -1,4 +1,4 @@
-A tutorial video is [here](https://www.youtube.com/watch?v=S1qK_TA52e4)
+A tutorial **video** is [here](https://www.youtube.com/watch?v=S1qK_TA52e4)
 
    
 Basic: 
